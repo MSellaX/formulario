@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario - Suporte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>Formulário de Suporte</h1>
+    <fieldset>
+        <legend> informações</legend>
+    <form action="./agradecimento.html" method="get">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="tipo-problema">Selecione o tipo do problema:</label>
+        <select id="tipo-problema" name="tipo-problema" required>
+            <option value="hardware">Hardware</option>
+            <option value="software">Software</option>
+            <option value="rede">Rede</option>
+            <option value="outro">Outro</option> 
+        </select><br><br>
+        
+        <label for="foto-problema">Envie a foto do problema:</label><br>
+        <input type="file" id="foto-problema" name="foto-problema" accept="image/*"><br><br>
+
+        <label for="descricao">Descrição do Problema:</label><br>
+        <textarea id="descricao" name="descricao" rows="4" cols="50" required></textarea><br><br>
+       
+        
+        <button type="submit">Enviar</button> 
+    </fieldset>
+    </form>
+</body>
+</html>
